@@ -23,3 +23,48 @@ nav a.info-link{color:#d9f4ff;text-shadow:0 0 12px #168cff70}
 .dot.active{background:var(--green);box-shadow:0 0 12px var(--green)}
 .arrow{border-color:#168cff55}
 .footer{background:#020817c9}
+
+
+/* NICOM FUTURE INTERFACE — vertical glass navigation rail */
+:root{--rail-width:86px}
+html{scroll-padding-top:24px}
+body{padding-left:var(--rail-width);background-color:#020713}
+body:before{background:radial-gradient(ellipse at 72% 12%,#0a3b6540,transparent 42%),linear-gradient(180deg,#020713a8,#020713e8),url("/blue-keyboard.jpg") center/cover fixed}
+.side-rail{position:fixed!important;inset:0 auto 0 0;width:var(--rail-width);height:100vh;z-index:100;border:0;border-right:1px solid #78caff36;border-radius:0;background:linear-gradient(180deg,#071626ed,#030914f2 55%,#061322ed)!important;backdrop-filter:blur(28px) saturate(155%);-webkit-backdrop-filter:blur(28px) saturate(155%);box-shadow:8px 0 36px #0008,1px 0 22px #168cff16;overflow:visible}
+.rail-inner{height:100%;display:flex;flex-direction:column;align-items:center;gap:22px;padding:18px 9px}
+.rail-brand{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:.73rem;letter-spacing:-.03em}
+.rail-brand img{width:43px;height:43px;border:1px solid #8ddaff66;box-shadow:0 0 20px #168cff30}
+.rail-brand span{white-space:nowrap}
+.rail-menu{display:flex!important;flex-direction:column;align-items:center;gap:5px;background:linear-gradient(145deg,#ffffff19,#168cff12);border:1px solid #80cfff55;border-radius:12px;padding:10px 8px;color:#dff5ff;box-shadow:inset 0 1px #ffffff25,0 0 18px #168cff18}
+.menu-glyph{font-size:1.15rem;line-height:1}
+.menu-word{font-size:.55rem;letter-spacing:.15em;font-weight:800}
+.side-rail nav{display:flex;flex:1;flex-direction:column;align-items:center;justify-content:center;gap:clamp(16px,3vh,28px);width:100%;min-height:0}
+.side-rail nav a{writing-mode:vertical-rl;transform:rotate(180deg);font-size:.72rem;font-weight:750;letter-spacing:.045em;color:#d4e6f5;padding:8px 5px;border-left:1px solid transparent;transition:color .2s,text-shadow .2s,border-color .2s}
+.side-rail nav a:hover,.side-rail nav a[aria-current="page"]{color:var(--green);text-shadow:0 0 13px #39ff78a0;border-left-color:var(--green)}
+.side-rail nav a.info-link{color:#d4e6f5;text-shadow:none}
+.rail-caption{writing-mode:vertical-rl;transform:rotate(180deg);font-size:.49rem;letter-spacing:.19em;color:#83a8c5;opacity:.7;white-space:nowrap}
+body>main,body>footer{margin-left:0}
+.navin{min-height:0}
+.hero,.page-hero{padding-top:clamp(52px,8vh,100px)}
+.glass,.card,.team-slider{border-color:#9bdcff38;box-shadow:inset 0 1px 0 #ffffff2a,0 18px 50px #0007,0 0 24px #168cff13}
+.card:hover,.glass:hover{border-color:#39ff7880}
+.btn{border-radius:10px;letter-spacing:.015em}
+.primary{background:linear-gradient(110deg,#39ff78,#39dfff);box-shadow:0 0 22px #168cff36,0 0 30px #39ff7818}
+@media(max-width:760px){
+ :root{--rail-width:64px}
+ .rail-inner{padding:12px 5px;gap:15px}
+ .rail-brand img{width:36px;height:36px}
+ .rail-brand span{font-size:.63rem}
+ .rail-menu{padding:9px 6px}
+ .side-rail nav{display:none;position:absolute;top:0;left:var(--rail-width);width:min(260px,calc(100vw - var(--rail-width)));height:100vh;padding:72px 20px 24px;align-items:stretch;justify-content:flex-start;gap:8px;background:#061426f5;border:1px solid #7ccfff40;border-left:0;border-radius:0 18px 18px 0;box-shadow:16px 0 38px #0009}
+ .side-rail nav.open{display:flex}
+ .side-rail nav a{writing-mode:horizontal-tb;transform:none;padding:13px 12px;border-left:0;border-bottom:1px solid #ffffff16;font-size:.92rem}
+ .side-rail nav a:hover,.side-rail nav a[aria-current="page"]{border-left:2px solid var(--green);background:#39ff7810}
+ .rail-caption{font-size:.43rem}
+ body{padding-left:var(--rail-width)}
+ .hero,.page-hero{padding-top:42px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .side-rail:after{content:"";position:absolute;top:0;right:-1px;width:1px;height:34%;background:linear-gradient(180deg,transparent,#39ff78,#168cff,transparent);filter:drop-shadow(0 0 7px #39ff78);animation:rail-scan 7s ease-in-out infinite alternate;pointer-events:none}
+ @keyframes rail-scan{from{transform:translateY(0)}to{transform:translateY(190%)}}
+}
