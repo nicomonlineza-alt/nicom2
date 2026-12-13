@@ -81,7 +81,7 @@ body>main,body>footer{margin-left:0}
 .rail-slider::-moz-range-thumb{width:14px;height:14px;border:2px solid #dff7ff;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #39ff7828,0 0 16px #39ff78aa}
 .side-rail nav a[aria-current="page"]{color:var(--green);text-shadow:0 0 13px #39ff78a0;border-left-color:var(--green)}
 @media(max-width:760px){
- .rail-nav-area{display:contents}
- .rail-slider{display:none}
+ .rail-nav-area{display:flex;flex:1;align-items:center;justify-content:center;min-height:0;width:100%}
+ .rail-slider{display:block;width:14px;height:65%;min-height:160px;max-height:340px}
  .side-rail nav{justify-content:flex-start;gap:8px}
 }
