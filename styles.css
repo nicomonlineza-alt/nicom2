@@ -231,3 +231,54 @@ nav a:hover{color:#d4ddcf}
 @media(prefers-reduced-motion:reduce){
   .card:hover,.glass:hover{transform:none}
 }
+
+
+/* NICOM-AI SIGNATURE HEADINGS — bold molten gold / electric amber */
+:root{
+  --nicom-gold:#ffd36a;
+  --nicom-amber:#ff9b42;
+  --nicom-orange:#ff6b35;
+}
+h1,h2,h3,.slide-copy h3{
+  font-family:'Manrope','DM Sans',sans-serif;
+  font-weight:850;
+  letter-spacing:-.055em;
+  color:#ffd36a;
+  text-shadow:
+    0 0 7px rgba(255,211,106,.48),
+    0 0 18px rgba(255,155,66,.38),
+    0 0 34px rgba(255,107,53,.18);
+}
+h1,h2,.slide-copy h3{
+  background:linear-gradient(105deg,#fff0b2 0%,#ffd36a 32%,#ffad50 68%,#ff7842 100%);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  text-shadow:
+    0 0 10px rgba(255,196,92,.32),
+    0 0 24px rgba(255,137,57,.25),
+    0 0 42px rgba(255,107,53,.12);
+}
+h3{
+  color:#ffc66a;
+  text-shadow:
+    0 0 6px rgba(255,196,92,.34),
+    0 0 16px rgba(255,137,57,.2);
+}
+.grad,h1 .grad,h2 .grad{
+  background:linear-gradient(100deg,#fff2bc 0%,#ffd36a 35%,#ff9b42 72%,#ff6b35 100%);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  text-shadow:0 0 16px rgba(255,155,66,.28);
+}
+.kicker,.tagline{
+  color:#ffb454;
+  text-shadow:0 0 12px rgba(255,155,66,.34);
+}
+.role{
+  color:#ffc66a!important;
+  text-shadow:0 0 12px rgba(255,155,66,.34);
+}
